@@ -1,0 +1,19 @@
+{
+  "name": "express-products-mongodb-redis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Catalogue DummyJSON avec pagination MongoDB et cache Redis par URL",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --env-file-if-exists=.env --test api.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.1",
+    "redis": "^5.12.5"
+  }
+}
